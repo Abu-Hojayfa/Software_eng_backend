@@ -82,6 +82,7 @@ Create a `.env` file in the project root with the following variables
 | `JWT_EXPIRES_IN` | Access-token lifetime (default `7d`) |
 | `JWT_REFRESH_SECRET` | Secret for signing refresh tokens |
 | `JWT_REFRESH_EXPIRES_IN` | Refresh-token lifetime (default `30d`) |
+| `BCRYPT_SALT_ROUNDS` | bcrypt hashing rounds (default `12`) |
 
 ## Scripts
 
